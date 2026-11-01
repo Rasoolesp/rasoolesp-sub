@@ -1,0 +1,4 @@
+[Rule]
+geoip, ir, direct
+host, login.emofid.com, direct
+host-keyword, emofid.com, direct
