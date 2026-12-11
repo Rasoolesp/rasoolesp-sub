@@ -1,6 +1,9 @@
-doubleclick.net
-googlesyndication.com
-googleadservices.com
-pagead2.googlesyndication.com
-tpc.googlesyndication.com
-adclick.g.doubleclick.net
+DOMAIN-SUFFIX,doubleclick.net,REJECT
+DOMAIN-SUFFIX,googlesyndication.com,REJECT
+DOMAIN-SUFFIX,googleadservices.com,REJECT
+DOMAIN-SUFFIX,pagead2.googlesyndication.com,REJECT
+DOMAIN-SUFFIX,tpc.googlesyndication.com,REJECT
+DOMAIN-SUFFIX,adclick.g.doubleclick.net,REJECT
+
+
+
